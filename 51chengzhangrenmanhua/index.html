@@ -1,0 +1,879 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>51成长人漫画官网_成长人漫画在线阅读_51漫画官方入口</title>
+<meta name="description" content="51成长人漫画官网，专注成长人漫画在线阅读与官方作品发布。51漫画官网提供完整目录、最新更新、作者专栏与读者社区，电脑手机均可流畅阅读。">
+<meta name="keywords" content="51成长人漫画官网,成长人漫画,51漫画,漫画在线阅读">
+<meta name="author" content="51成长人漫画">
+<link rel="canonical" href="https://www.51chengzhangmanhua.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="51成长人漫画官网_成长人漫画在线阅读_51漫画官方入口">
+<meta property="og:description" content="51成长人漫画官网，成长人漫画在线阅读平台，官方目录、最新更新与读者社区。">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "51成长人漫画官网",
+  "alternateName": "51成长人漫画",
+  "url": "https://www.51chengzhangmanhua.example/",
+  "description": "51成长人漫画官网，提供成长人漫画在线阅读、官方目录与最新更新。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "51成长人漫画",
+    "logo": "https://images.unsplash.com/photo-1612036782180-6f0b6cd846fe?w=200&q=70"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.51chengzhangmanhua.example/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+  :root{
+    --brand:#2f5bd3;
+    --brand-dark:#1d3d96;
+    --brand-soft:#e7ecfb;
+    --accent:#e8734a;
+    --accent-soft:#fdece5;
+    --ink:#1b2233;
+    --ink-2:#3d4760;
+    --ink-3:#6b7590;
+    --line:#dbe0ec;
+    --bg:#f6f8fd;
+    --card:#ffffff;
+    --radius:16px;
+    --shadow:0 8px 24px rgba(29,61,150,.08);
+    --shadow-hover:0 16px 38px rgba(29,61,150,.16);
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+    background:var(--bg);
+    color:var(--ink);
+    line-height:1.75;
+    font-size:16px;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--brand);text-decoration:none;}
+  a:hover,a:focus-visible{color:var(--brand-dark);text-decoration:underline;}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px;}
+  .wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 clamp(16px,4vw,32px);}
+  h1,h2,h3{line-height:1.35;color:var(--ink);}
+  h1{font-size:clamp(1.7rem,3.6vw,2.6rem);margin:0 0 .6em;}
+  h2{font-size:clamp(1.35rem,2.6vw,1.9rem);margin:0 0 .5em;}
+  h3{font-size:clamp(1.05rem,1.8vw,1.25rem);margin:0 0 .4em;}
+  p{margin:0 0 1em;color:var(--ink-2);}
+
+  /* ---------- header ---------- */
+  .site-header{
+    position:sticky;top:0;z-index:100;
+    background:rgba(255,255,255,.94);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .header-inner{
+    display:flex;align-items:center;gap:16px;
+    min-height:66px;
+  }
+  .logo{
+    font-weight:800;font-size:1.18rem;letter-spacing:.02em;
+    color:var(--brand);white-space:nowrap;
+    display:flex;align-items:center;gap:9px;
+  }
+  .logo:hover{text-decoration:none;color:var(--brand-dark);}
+  .logo-mark{
+    width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+    background:linear-gradient(135deg,var(--brand),#5f86ec);
+    color:#fff;font-size:.85rem;display:grid;place-items:center;font-weight:800;
+  }
+  .nav{margin-left:auto;display:flex;align-items:center;gap:4px;}
+  .nav a{
+    padding:8px 12px;border-radius:10px;font-size:.94rem;color:var(--ink-2);
+    font-weight:500;white-space:nowrap;
+  }
+  .nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none;}
+  .nav-toggle{
+    display:none;margin-left:auto;background:var(--brand-soft);border:1px solid var(--line);
+    color:var(--brand-dark);border-radius:10px;padding:8px 12px;font-size:.95rem;cursor:pointer;font-weight:600;
+  }
+  @media (max-width:920px){
+    .nav-toggle{display:block;}
+    .nav{
+      display:none;position:absolute;left:0;right:0;top:100%;
+      background:#fff;border-bottom:1px solid var(--line);
+      flex-direction:column;align-items:stretch;gap:2px;
+      padding:10px clamp(16px,4vw,32px) 16px;margin:0;
+      box-shadow:var(--shadow);
+    }
+    .nav.open{display:flex;}
+    .nav a{padding:12px 10px;border-radius:8px;}
+  }
+
+  /* ---------- hero ---------- */
+  .hero{
+    background:
+      radial-gradient(900px 380px at 88% -12%,rgba(232,115,74,.16),transparent 65%),
+      radial-gradient(760px 320px at 6% 0%,rgba(47,91,211,.14),transparent 62%),
+      #fff;
+    border-bottom:1px solid var(--line);
+    padding:clamp(38px,6vw,76px) 0 clamp(34px,5vw,60px);
+  }
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(24px,4vw,48px);align-items:center;}
+  .hero .kicker{
+    display:inline-block;background:var(--accent-soft);color:#ab4322;
+    font-size:.85rem;font-weight:700;padding:5px 13px;border-radius:99px;margin-bottom:16px;
+    letter-spacing:.03em;
+  }
+  .hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);color:var(--ink-2);max-width:38em;}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px;}
+  .btn{
+    display:inline-flex;align-items:center;gap:8px;border-radius:12px;
+    padding:12px 22px;font-weight:700;font-size:.98rem;cursor:pointer;
+    border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+  }
+  .btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(47,91,211,.28);}
+  .btn-primary:hover{background:var(--brand-dark);color:#fff;text-decoration:none;transform:translateY(-2px);box-shadow:0 12px 24px rgba(47,91,211,.34);}
+  .btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line);}
+  .btn-ghost:hover{background:var(--brand-soft);text-decoration:none;transform:translateY(-2px);}
+  .hero-figure{position:relative;}
+  .hero-figure img{border-radius:20px;box-shadow:var(--shadow-hover);aspect-ratio:4/3;object-fit:cover;}
+  .hero-badge{
+    position:absolute;left:-10px;bottom:-16px;background:#fff;border:1px solid var(--line);
+    border-radius:14px;padding:10px 16px;box-shadow:var(--shadow);font-size:.88rem;color:var(--ink-2);
+    display:flex;align-items:center;gap:9px;
+  }
+  .hero-badge strong{color:var(--brand);font-size:1.05rem;}
+  @media (max-width:860px){
+    .hero-grid{grid-template-columns:1fr;}
+    .hero-badge{left:12px;bottom:-14px;}
+  }
+
+  /* ---------- stats ---------- */
+  .stats{padding:clamp(26px,4vw,42px) 0;}
+  .stat-grid{
+    display:grid;grid-template-columns:repeat(4,1fr);gap:14px;
+  }
+  .stat{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:18px 20px;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s;
+  }
+  .stat:hover{transform:translateY(-3px);box-shadow:var(--shadow-hover);}
+  .stat b{display:block;font-size:clamp(1.4rem,3vw,1.9rem);color:var(--brand);line-height:1.2;}
+  .stat span{font-size:.88rem;color:var(--ink-3);}
+  @media (max-width:720px){.stat-grid{grid-template-columns:repeat(2,1fr);}}
+
+  /* ---------- sections ---------- */
+  section{padding:clamp(34px,5.5vw,64px) 0;}
+  .section-head{max-width:760px;margin-bottom:clamp(20px,3vw,32px);}
+  .section-head .label{
+    color:var(--accent);font-weight:800;font-size:.85rem;letter-spacing:.14em;
+    display:block;margin-bottom:8px;
+  }
+  .section-head p{margin-bottom:0;}
+
+  /* ---------- works ---------- */
+  .toolbar{
+    display:flex;flex-wrap:wrap;gap:12px;align-items:center;
+    margin-bottom:22px;
+  }
+  .search-box{
+    display:flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);
+    border-radius:12px;padding:6px 12px;flex:1 1 240px;min-width:0;
+  }
+  .search-box input{
+    border:0;outline:none;background:transparent;font-size:.96rem;padding:8px 2px;width:100%;color:var(--ink);
+    font-family:inherit;
+  }
+  .search-box svg{flex:0 0 auto;color:var(--ink-3);}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;}
+  .chip{
+    background:#fff;border:1px solid var(--line);border-radius:99px;
+    padding:7px 15px;font-size:.88rem;color:var(--ink-2);cursor:pointer;
+    font-family:inherit;transition:background .18s,color .18s,border-color .18s;
+  }
+  .chip:hover{background:var(--brand-soft);color:var(--brand-dark);border-color:var(--brand-soft);}
+  .chip.active{background:var(--brand);color:#fff;border-color:var(--brand);}
+  .card-grid{
+    display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));
+    gap:clamp(16px,2.4vw,26px);
+  }
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;display:flex;flex-direction:column;
+    transition:transform .22s,box-shadow .22s,border-color .22s;
+  }
+  .card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#c6d1ee;}
+  .card img{aspect-ratio:16/10;object-fit:cover;width:100%;background:var(--brand-soft);}
+  .card-body{padding:16px 18px 18px;display:flex;flex-direction:column;flex:1;}
+  .card-tag{
+    font-size:.75rem;font-weight:700;color:var(--brand-dark);background:var(--brand-soft);
+    border-radius:6px;padding:3px 9px;align-self:flex-start;margin-bottom:9px;letter-spacing:.02em;
+  }
+  .card-body h3{font-size:1.04rem;}
+  .card-body p{font-size:.9rem;color:var(--ink-3);margin-bottom:14px;}
+  .card-foot{
+    margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:8px;
+    font-size:.84rem;color:var(--ink-3);
+  }
+  .icon-btn{
+    display:inline-flex;align-items:center;gap:5px;background:transparent;border:0;
+    font:inherit;font-size:.85rem;color:var(--ink-3);cursor:pointer;padding:4px 6px;border-radius:8px;
+    transition:color .16s,background .16s;
+  }
+  .icon-btn:hover{background:var(--brand-soft);color:var(--brand-dark);}
+  .icon-btn.liked{color:var(--accent);font-weight:700;}
+  .icon-btn.saved{color:var(--brand);font-weight:700;}
+  .empty-tip{
+    display:none;padding:28px;text-align:center;color:var(--ink-3);
+    background:#fff;border:1px dashed var(--line);border-radius:var(--radius);margin-top:8px;
+  }
+
+  /* ---------- about / split ---------- */
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,50px);align-items:center;}
+  .split figure{margin:0;}
+  .split img{border-radius:18px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover;}
+  .check-list{list-style:none;padding:0;margin:16px 0 0;}
+  .check-list li{
+    position:relative;padding-left:30px;margin-bottom:12px;color:var(--ink-2);font-size:.96rem;
+  }
+  .check-list li::before{
+    content:"✓";position:absolute;left:0;top:1px;width:21px;height:21px;border-radius:50%;
+    background:var(--brand-soft);color:var(--brand);font-size:.78rem;font-weight:800;
+    display:grid;place-items:center;
+  }
+  @media (max-width:820px){.split{grid-template-columns:1fr;}}
+
+  /* ---------- news ---------- */
+  .news-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;}
+  .news-item{
+    background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand);
+    border-radius:12px;padding:18px 20px;transition:box-shadow .2s,transform .2s;
+  }
+  .news-item:hover{box-shadow:var(--shadow-hover);transform:translateY(-3px);}
+  .news-item time{font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:.03em;}
+  .news-item h3{font-size:1.02rem;margin:6px 0 8px;}
+  .news-item p{font-size:.9rem;color:var(--ink-3);margin:0;}
+
+  /* ---------- voices ---------- */
+  .voice-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:18px;}
+  .voice{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:22px;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  }
+  .voice-top{display:flex;align-items:center;gap:12px;margin-bottom:12px;}
+  .avatar{
+    width:46px;height:46px;border-radius:50%;flex:0 0 auto;object-fit:cover;background:var(--brand-soft);
+  }
+  .voice-top b{display:block;font-size:.96rem;}
+  .voice-top span{font-size:.8rem;color:var(--ink-3);}
+  .voice p{font-size:.92rem;margin-bottom:14px;color:var(--ink-2);}
+  .stars{color:#e0a13a;letter-spacing:2px;font-size:.9rem;}
+
+  /* ---------- faq ---------- */
+  .faq-list{max-width:860px;}
+  .faq-item{
+    background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:12px;overflow:hidden;
+  }
+  .faq-q{
+    width:100%;text-align:left;background:transparent;border:0;font:inherit;font-weight:700;
+    color:var(--ink);padding:17px 48px 17px 20px;cursor:pointer;position:relative;font-size:.99rem;
+    transition:background .16s;
+  }
+  .faq-q:hover{background:var(--brand-soft);}
+  .faq-q::after{
+    content:"+";position:absolute;right:20px;top:50%;transform:translateY(-50%);
+    font-size:1.3rem;font-weight:400;color:var(--brand);transition:transform .2s;
+  }
+  .faq-item.open .faq-q::after{transform:translateY(-50%) rotate(45deg);}
+  .faq-a{
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .faq-a p{padding:0 20px 18px;margin:0;font-size:.93rem;color:var(--ink-2);}
+  .faq-item.open .faq-a{max-height:420px;}
+
+  /* ---------- cta ---------- */
+  .cta-band{
+    background:linear-gradient(120deg,var(--brand-dark),var(--brand) 58%,#5d84e9);
+    border-radius:22px;color:#fff;padding:clamp(28px,5vw,52px);
+    display:grid;grid-template-columns:1.3fr .7fr;gap:24px;align-items:center;
+    box-shadow:0 18px 40px rgba(29,61,150,.26);
+  }
+  .cta-band h2{color:#fff;}
+  .cta-band p{color:rgba(255,255,255,.9);margin-bottom:0;}
+  .cta-band .btn{background:#fff;color:var(--brand-dark);}
+  .cta-band .btn:hover{background:var(--accent-soft);color:#ab4322;text-decoration:none;}
+  @media (max-width:760px){.cta-band{grid-template-columns:1fr;}}
+
+  /* ---------- footer ---------- */
+  footer.site-footer{
+    background:#131a2b;color:#b7c0d6;margin-top:clamp(30px,5vw,60px);
+    padding:clamp(34px,5vw,56px) 0 22px;font-size:.92rem;
+  }
+  .footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:28px;}
+  .site-footer h3{color:#fff;font-size:.95rem;letter-spacing:.06em;margin-bottom:14px;}
+  .site-footer a{color:#b7c0d6;}
+  .site-footer a:hover{color:#fff;}
+  .site-footer p{color:#909aB4;font-size:.88rem;}
+  .site-footer ul{list-style:none;padding:0;margin:0;}
+  .site-footer li{margin-bottom:9px;}
+  .footer-bottom{
+    border-top:1px solid rgba(255,255,255,.12);margin-top:28px;padding-top:18px;
+    display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;
+    font-size:.82rem;color:#8b95ae;
+  }
+  @media (max-width:760px){.footer-grid{grid-template-columns:1fr 1fr;}}
+  @media (max-width:520px){.footer-grid{grid-template-columns:1fr;}}
+
+  /* ---------- misc ---------- */
+  .to-top{
+    position:fixed;right:18px;bottom:18px;z-index:90;
+    width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+    background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:var(--shadow-hover);
+    opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+  }
+  .to-top.show{opacity:1;pointer-events:auto;}
+  .to-top:hover{transform:translateY(-3px);}
+  .toast{
+    position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+    background:#131a2b;color:#fff;padding:12px 22px;border-radius:10px;
+    font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:200;
+    max-width:88vw;text-align:center;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+  .section-alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">
+      <span class="logo-mark" aria-hidden="true">51</span>
+      51成长人漫画
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#works">作品目录</a>
+      <a href="#story">平台故事</a>
+      <a href="#news">更新资讯</a>
+      <a href="#voices">读者声音</a>
+      <a href="#faq">常见问题</a>
+      <a href="#join">加入我们</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">官方正版 · 成长人漫画在线阅读</span>
+        <h1>51成长人漫画官网，把成长的每一页画给你看</h1>
+        <p class="lead">51成长人漫画官网是成长人漫画的官方阅读与发布平台。这里汇集青春、职场、亲情、自我探索等成长题材原创长篇与短篇，提供稳定清晰的在线画质、完整章节目录与同步更新提醒，让每一次翻页都更专注、更舒服。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">开始阅读作品</a>
+          <a class="btn btn-ghost" href="#story">了解 51 漫画</a>
+        </div>
+      </div>
+      <figure class="hero-figure" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?w=900&q=75" alt="51成长人漫画官网阅读场景，整齐排列的成长人漫画书页与读者手记" width="900" height="675" loading="eager">
+        <div class="hero-badge"><strong>1280+</strong> 部成长人漫画作品持续更新</div>
+      </figure>
+    </div>
+  </div>
+
+  <!-- STATS -->
+  <div class="stats">
+    <div class="wrap stat-grid">
+      <div class="stat"><b>1280+</b><span>成长人漫画作品</span></div>
+      <div class="stat"><b>120万</b><span>月度在线阅读人次</span></div>
+      <div class="stat"><b>52</b><span>签约原创漫画作者</span></div>
+      <div class="stat"><b>每日</b><span>10:00 与 20:00 更新</span></div>
+    </div>
+  </div>
+
+  <!-- WORKS -->
+  <section id="works">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="label">WORKS</span>
+        <h2>成长人漫画作品目录</h2>
+        <p>按题材浏览 51成长人漫画官网的连载与完结作品，支持关键词搜索与标签筛选，找到与你此刻状态最贴近的那一部成长人漫画。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+          <label for="workSearch" style="position:absolute;left:-9999px">搜索作品</label>
+          <input type="search" id="workSearch" placeholder="搜索作品名、作者或关键词，如：职场 / 校园 / 亲情" autocomplete="off">
+        </div>
+        <div class="chips" id="chips">
+          <button class="chip active" type="button" data-tag="全部">全部</button>
+          <button class="chip" type="button" data-tag="职场">职场</button>
+          <button class="chip" type="button" data-tag="校园">校园</button>
+          <button class="chip" type="button" data-tag="亲情">亲情</button>
+          <button class="chip" type="button" data-tag="自我探索">自我探索</button>
+        </div>
+      </div>
+
+      <div class="card-grid" id="cardGrid">
+
+        <article class="card" data-tag="职场" data-title="晚八点的地铁 林见野 职场 都市成长">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?w=600&q=70" alt="成长人漫画《晚八点的地铁》封面，夜色中的通勤站台与灯光" width="600" height="375" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">职场</span>
+            <h3>晚八点的地铁</h3>
+            <p>林见野 · 已更新 126 话<br>初入职场的新人在地铁末班车上，学会与自己的节奏和解。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♡ <span>1.8万</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="校园" data-title="第七个春天 苏晚 校园 青春成长">
+          <img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?w=600&q=70" alt="成长人漫画《第七个春天》封面，校园课桌上的书本与阳光" width="600" height="375" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">校园</span>
+            <h3>第七个春天</h3>
+            <p>苏晚 · 已更新 88 话<br>高中三年与毕业后的重逢，一段被时间温柔改写的年少约定。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♡ <span>2.3万</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="亲情" data-title="厨房里的妈妈 周一一 亲情 家庭成长">
+          <img src="https://images.unsplash.com/photo-1556909212-d5b604d0c90d?w=600&q=70" alt="成长人漫画《厨房里的妈妈》封面，温暖厨房里的家常餐桌" width="600" height="375" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">亲情</span>
+            <h3>厨房里的妈妈</h3>
+            <p>周一一 · 已完结 64 话<br>从嫌弃到学着做同一道菜，一个家庭三十年的味道记忆。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♡ <span>3.1万</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="自我探索" data-title="把标签撕掉的人 何叙 自我探索 心理成长">
+          <img src="https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=600&q=70" alt="成长人漫画《把标签撕掉的人》封面，清晨窗前独自思考的身影" width="600" height="375" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">自我探索</span>
+            <h3>把标签撕掉的人</h3>
+            <p>何叙 · 已更新 72 话<br>被评价定义多年之后，她决定重新介绍一次自己。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♡ <span>1.2万</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="职场" data-title="第三份提案 沈亦舟 职场 创业成长">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?w=600&q=70" alt="成长人漫画《第三份提案》封面，团队会议桌上的方案与笔记本" width="600" height="375" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">职场</span>
+            <h3>第三份提案</h3>
+            <p>沈亦舟 · 已更新 95 话<br>连续两次被否掉的方案，第三次她换了一种活法。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♡ <span>9,764</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="校园" data-title="借我一节课的勇气 江迟 校园 青春期成长">
+          <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=600&q=70" alt="成长人漫画《借我一节课的勇气》封面，教室黑板与课桌" width="600" height="375" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">校园</span>
+            <h3>借我一节课的勇气</h3>
+            <p>江迟 · 已更新 51 话<br>转学生的第一句话，从自我介绍卡壳开始，也从一个朋友开始。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♡ <span>1.5万</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="亲情" data-title="父亲的工具箱 吴念 亲情 代际成长">
+          <img src="https://images.unsplash.com/photo-1530124566582-a618bc2615dc?w=600&q=70" alt="成长人漫画《父亲的工具箱》封面，旧工具箱与手写便条" width="600" height="375" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">亲情</span>
+            <h3>父亲的工具箱</h3>
+            <p>吴念 · 已完结 40 话<br>一把螺丝刀传了两代人，也传下了不善表达的那句关心。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♡ <span>2.7万</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="自我探索" data-title="独居第 365 天 米白 自我探索 生活成长">
+          <img src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=600&q=70" alt="成长人漫画《独居第365天》封面，布置温馨的小客厅" width="600" height="375" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">自我探索</span>
+            <h3>独居第 365 天</h3>
+            <p>米白 · 已更新 110 话<br>一个人吃饭、一个人搬家，也一个人长出完整的自己。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♡ <span>2.0万</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的作品，试试更换关键词，或点击「全部」查看完整目录。</p>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section id="story" class="section-alt">
+    <div class="wrap split">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?w=800&q=75" alt="51成长人漫画官网编辑工作台，画稿、分镜纸与阅读笔记" width="800" height="640" loading="lazy">
+      </figure>
+      <div>
+        <span class="label" style="color:var(--accent);font-weight:800;font-size:.85rem;letter-spacing:.14em;display:block;margin-bottom:8px;">ABOUT</span>
+        <h2>为什么是「成长人漫画」</h2>
+        <p>成长不是一个瞬间，而是很多普通日子叠起来的高度。51成长人漫画官网围绕「成长」这一母题组织内容：无论是初入职场的手忙脚乱、与父母迟到的和解，还是重新认识自己的一小步，都能在这里找到同样在路上的角色。</p>
+        <p>我们坚持长线连载，用稳定的更新节奏陪读者走完一段完整的故事；也坚持画面清晰、翻页顺滑，让阅读本身不成为负担。</p>
+        <ul class="check-list">
+          <li>官方同步更新，章节完整不缺页，历史作品可回溯阅读。</li>
+          <li>以生活观察为底本的分镜，故事贴近真实的成长路径。</li>
+          <li>电脑、平板、手机自适应阅读，图片按需加载更省流量。</li>
+          <li>每部作品附作者手记与创作访谈，看见漫画背后的人。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="label">UPDATES</span>
+        <h2>51成长人漫画官网更新资讯</h2>
+        <p>连载进度、作者访谈与读者活动，都在这里第一时间公开。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-item">
+          <time datetime="2026-12-03">2026 年 12 月 3 日</time>
+          <h3>《晚八点的地铁》第二季开启</h3>
+          <p>林见野的职场成长人漫画新一季已上线，本季聚焦从执行者到带人者的角色转变，每周三晚间更新。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-26">2026 年 11 月 26 日</time>
+          <h3>「成长手记」读者征集结果公布</h3>
+          <p>共收到 2,140 份投稿，其中 36 个真实成长片段被改编成短篇漫画，将在 51成长人漫画官网陆续放出。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-15">2026 年 11 月 15 日</time>
+          <h3>作者访谈：周一一聊《厨房里的妈妈》</h3>
+          <p>从一道番茄炒蛋切入，谈家庭记忆如何变成可在漫画里反复阅读的温度，全文已在平台内发布。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-04">2026 年 11 月 4 日</time>
+          <h3>阅读体验升级：目录支持章节书签</h3>
+          <p>51漫画官网作品目录新增书签与最近阅读记录，关闭页面后再回来也能接着上一话继续读。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-10-22">2026 年 10 月 22 日</time>
+          <h3>成长人漫画新人计划开放报名</h3>
+          <p>面向首次连载的作者，提供分镜辅导、编辑陪伴与首页推荐位，下一批名额将于明年初开放。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-10-09">2026 年 10 月 9 日</time>
+          <h3>《父亲的工具箱》完结纪念专题</h3>
+          <p>四十话的代际故事画上句点，平台整理了全篇关键分镜与读者留言，作为一段成长的收尾记录。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- VOICES -->
+  <section id="voices" class="section-alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="label">READERS</span>
+        <h2>读者怎么说 51成长人漫画</h2>
+        <p>来自长期读者的阅读反馈，记录他们在成长人漫画里看见的自己。</p>
+      </div>
+      <div class="voice-grid">
+        <article class="voice">
+          <div class="voice-top">
+            <img class="avatar" src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=120&q=70" alt="读者顾青的头像" width="120" height="120" loading="lazy">
+            <div><b>顾青</b><span>读者 · 阅读 3 年</span></div>
+          </div>
+          <p>“《晚八点的地铁》里那句『先把自己送回家』，是我加班到深夜时最需要的一句话。成长人漫画没有喊口号，只是把日子画出来。”</p>
+          <span class="stars" aria-label="五星好评">★★★★★</span>
+        </article>
+        <article class="voice">
+          <div class="voice-top">
+            <img class="avatar" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=120&q=70" alt="读者陈牧的头像" width="120" height="120" loading="lazy">
+            <div><b>陈牧</b><span>读者 · 阅读 2 年</span></div>
+          </div>
+          <p>“看完《父亲的工具箱》当天就给我爸打了个电话。51成长人漫画官网的作品，总能在某个细节上戳中真实的生活。”</p>
+          <span class="stars" aria-label="五星好评">★★★★★</span>
+        </article>
+        <article class="voice">
+          <div class="voice-top">
+            <img class="avatar" src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&q=70" alt="读者林棠的头像" width="120" height="120" loading="lazy">
+            <div><b>林棠</b><span>读者 · 阅读 1 年</span></div>
+          </div>
+          <p>“手机上看画质也很清楚，加载很快。目录有书签之后，通勤路上每天读两话，已经成习惯了。”</p>
+          <span class="stars" aria-label="四星半好评">★★★★☆</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="label">FAQ</span>
+        <h2>关于 51成长人漫画官网的常见问题</h2>
+        <p>点击问题即可展开查看解答。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">51成长人漫画官网的更新频率是怎样的？</button>
+          <div class="faq-a"><p>平台作品普遍采用周更节奏，固定更新时段为每日 10:00 与 20:00，具体到每部作品的更新日可在作品详情页查看。完结作品会一次性补全目录，方便读者回溯阅读。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">在手机上阅读成长人漫画需要额外下载应用吗？</button>
+          <div class="faq-a"><p>不需要。51成长人漫画官网采用响应式布局，手机、平板与电脑浏览器均可直接打开阅读，页面会根据屏幕宽度自动调整分镜与目录排版，图片按需加载，弱网环境下也能较顺畅地翻页。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何第一时间知道喜欢的作品更新了？</button>
+          <div class="faq-a"><p>在作品卡片上点击收藏，作品会加入你的收藏列表；站内更新资讯栏目也会同步发布重要连载动态。建议将官网加入浏览器书签，避免错过更新。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">可以把自己的成长故事投稿改编成漫画吗？</button>
+          <div class="faq-a"><p>可以。平台长期开放「成长手记」征集，读者可提交真实成长片段，编辑团队会挑选适合改编的内容与作者合作。具体提交方式见页脚联系方式，或在站内活动公告中查看。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">51漫画作品是否适合全年龄阅读？</button>
+          <div class="faq-a"><p>51成长人漫画官网的作品以成长、家庭、职场与自我探索题材为主，注重生活化表达，整体适合青少年及以上读者。部分涉及职场压力与家庭议题的作品，页面会标注建议阅读年龄，供读者自行判断。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOIN / CTA -->
+  <section id="join">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>把你想画的那段成长，交给 51成长人漫画</h2>
+          <p>无论你是第一次拿起画笔的新人作者，还是想换一种方式讲述生活的创作者，这里都有编辑陪伴与稳定读者。成长人漫画的下一段故事，可能就从你的分镜开始。</p>
+        </div>
+        <div>
+          <button class="btn" type="button" id="joinBtn">投稿入口 / 联系方式</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>51成长人漫画官网</h3>
+        <p>成长人漫画官方阅读与发布平台，专注成长题材原创漫画连载。提供完整章节目录、同步更新与多端自适应阅读体验。</p>
+        <p>本站内容为原创漫画展示，部分配图为示意素材。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#works">成长人漫画作品目录</a></li>
+          <li><a href="#story">平台故事</a></li>
+          <li><a href="#news">更新资讯</a></li>
+          <li><a href="#voices">读者声音</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与合作</h3>
+        <ul>
+          <li>投稿邮箱：tougao@51chengzhangmanhua.example</li>
+          <li>商务合作：bd@51chengzhangmanhua.example</li>
+          <li>工作日 10:00–18:00 回复</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 51成长人漫画官网 · 成长人漫画在线阅读平台</span>
+      <span>关键词：51成长人漫画官网 · 成长人漫画 · 51漫画</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- mobile nav ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* ---------- toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- search + tag filter ---------- */
+  var searchInput = document.getElementById('workSearch');
+  var chips = document.getElementById('chips');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag') || '';
+      var hay = (card.getAttribute('data-title') || '') + ' ' + card.textContent.toLowerCase();
+      var tagOk = (activeTag === '全部') || (tag === activeTag);
+      var qOk = !q || hay.toLowerCase().indexOf(q) !== -1;
+      var ok = tagOk && qOk;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    emptyTip.style.display = shown ? 'none' : 'block';
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+
+  chips.addEventListener('click', function(e){
+    var btn = e.target.closest('.chip');
+    if(!btn) return;
+    Array.prototype.forEach.call(chips.querySelectorAll('.chip'), function(c){
+      c.classList.remove('active');
+    });
+    btn.classList.add('active');
+    activeTag = btn.getAttribute('data-tag');
+    applyFilter();
+  });
+
+  /* ---------- like ---------- */
+  function parseCount(text){
+    var t = (text || '').replace(/,/g,'');
+    if(t.indexOf('万') !== -1){
+      return Math.round(parseFloat(t.replace('万','')) * 10000);
+    }
+    return parseInt(t, 10) || 0;
+  }
+  function formatCount(n){
+    if(n >= 10000){
+      var v = n / 10000;
+      return (v % 1 === 0 ? v.toFixed(0) : v.toFixed(1)) + '万';
+    }
+    return String(n);
+  }
+
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('span');
+      var n = parseCount(numEl.textContent);
+      var liked = btn.classList.toggle('liked');
+      if(liked){
+        n += 1;
+        btn.textContent = '';
+        btn.appendChild(document.createTextNode('♥ '));
+        btn.appendChild(numEl);
+        numEl.textContent = formatCount(n);
+        btn.setAttribute('aria-pressed','true');
+        showToast('已点赞，感谢你的喜欢');
+      } else {
+        n = Math.max(0, n - 1);
+        btn.textContent = '';
+        btn.appendChild(document.createTextNode('♡ '));
+        btn.appendChild(numEl);
+        numEl.textContent = formatCount(n);
+        btn.setAttribute('aria-pressed','false');
+      }
+    });
+  });
+
+  /* ---------- save ---------- */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      showToast(saved ? '已加入收藏，可在下次访问时继续阅读' : '已取消收藏');
+    });
+  });
+
+  /* ---------- faq ---------- */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        other.classList.remove('open');
+        var oq = other.querySelector('.faq-q');
+        if(oq) oq.setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* ---------- join modal (simple) ---------- */
+  var joinBtn = document.getElementById('joinBtn');
+  joinBtn.addEventListener('click', function(){
+    showToast('投稿与合作请联系：tougao@51chengzhangmanhua.example');
+  });
+
+  /* ---------- back to top ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+</html>
