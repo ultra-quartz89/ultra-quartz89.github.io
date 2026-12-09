@@ -1,0 +1,768 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>91魔改短剧_短剧二次创作社区_魔改剧情与创意剪辑</title>
+<meta name="description" content="91魔改短剧是专注短剧二次创作的创意社区，汇集魔改剧情、创意剪辑、角色重塑与高能名场面再造，为爱好者提供灵感交流与作品展示平台。">
+<meta name="keywords" content="91魔改短剧,短剧二次创作,魔改剧情,创意剪辑,短剧社区">
+<link rel="canonical" href="https://www.91mogai.example.com/">
+<meta property="og:title" content="91魔改短剧_短剧二次创作社区_魔改剧情与创意剪辑">
+<meta property="og:description" content="专注短剧二次创作的创意社区，分享魔改剧情、创意剪辑与角色重塑的灵感与作品。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#5b3df5;
+  --brand-dark:#3a22c9;
+  --brand-soft:#ede9ff;
+  --accent:#ff5d8f;
+  --ink:#1c1a2e;
+  --ink-2:#4a4763;
+  --line:#e3e0f0;
+  --bg:#f7f6fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(58,34,201,.08);
+  --shadow-hover:0 14px 36px rgba(58,34,201,.16);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{width:min(1120px,92vw);margin:0 auto}
+section{padding:72px 0;scroll-margin-top:76px}
+section:nth-of-type(even){background:#fff}
+h1,h2,h3{line-height:1.35;letter-spacing:.5px}
+h2{font-size:clamp(1.45rem,2.6vw,2rem);margin-bottom:12px}
+h3{font-size:1.1rem;margin-bottom:8px}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:2px;color:var(--brand-dark);
+  background:var(--brand-soft);padding:4px 12px;border-radius:999px;margin-bottom:14px;font-weight:600;
+}
+.lead{color:var(--ink-2);max-width:70ch;margin-bottom:34px}
+/* ---------- header ---------- */
+header{
+  position:sticky;top:0;z-index:60;background:rgba(247,246,252,.92);
+  backdrop-filter:blur(12px);border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.15rem;color:var(--ink);text-decoration:none}
+.logo:hover{text-decoration:none}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:800;letter-spacing:0;
+}
+.logo .name{white-space:nowrap}
+.nav-links{display:flex;align-items:center;gap:4px}
+.nav-links a{
+  padding:8px 12px;border-radius:10px;color:var(--ink-2);font-size:.94rem;font-weight:500;
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none;outline:none}
+.nav-cta{
+  background:var(--brand);color:#fff!important;padding:9px 16px;border-radius:10px;font-weight:600;
+  transition:background .2s,transform .2s;
+}
+.nav-cta:hover{background:var(--brand-dark);transform:translateY(-1px);text-decoration:none}
+.burger{
+  display:none;width:42px;height:42px;border:1px solid var(--line);background:#fff;border-radius:10px;
+  cursor:pointer;padding:0;align-items:center;justify-content:center;flex-direction:column;gap:5px;
+}
+.burger span{display:block;width:18px;height:2px;background:var(--ink);border-radius:2px;transition:transform .25s,opacity .25s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+/* ---------- hero ---------- */
+.hero{padding:64px 0 72px;background:
+  radial-gradient(900px 420px at 85% -10%,rgba(91,61,245,.14),transparent 70%),
+  radial-gradient(700px 380px at 0% 110%,rgba(255,93,143,.12),transparent 70%),
+  var(--bg);}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+.hero h1{font-size:clamp(1.7rem,4.2vw,2.85rem);font-weight:800;margin-bottom:18px}
+.hero h1 em{font-style:normal;color:var(--brand);position:relative}
+.hero h1 em::after{content:"";position:absolute;left:0;right:0;bottom:2px;height:9px;background:rgba(255,93,143,.22);border-radius:4px;z-index:-1}
+.hero p{color:var(--ink-2);margin-bottom:26px;max-width:56ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:26px}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;border-radius:12px;padding:12px 22px;font-weight:600;
+  border:1px solid transparent;cursor:pointer;font-size:.96rem;font-family:inherit;
+  transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(91,61,245,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none;color:#fff}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-dark);transform:translateY(-2px);text-decoration:none}
+.hero-stats{display:flex;flex-wrap:wrap;gap:28px}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--brand-dark)}
+.hero-stats div span{font-size:.85rem;color:var(--ink-2)}
+.hero-card{
+  background:#fff;border-radius:22px;padding:14px;box-shadow:var(--shadow);border:1px solid var(--line);
+  transform:rotate(-1.2deg);transition:transform .3s;
+}
+.hero-card:hover{transform:rotate(0) translateY(-4px);box-shadow:var(--shadow-hover)}
+.hero-card img{border-radius:14px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-card .cap{display:flex;justify-content:space-between;align-items:center;padding:12px 6px 4px;font-size:.86rem;color:var(--ink-2)}
+.tag{display:inline-block;font-size:.75rem;padding:3px 10px;border-radius:999px;background:var(--brand-soft);color:var(--brand-dark);font-weight:600}
+/* ---------- cards / grid ---------- */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:28px}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px;
+  box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s,border-color .25s;
+  display:flex;flex-direction:column;gap:10px;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#d5cdfa}
+.card p{color:var(--ink-2);font-size:.94rem}
+.card .icon{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font-size:1.2rem;
+  background:var(--brand-soft);color:var(--brand-dark);font-weight:800;
+}
+/* ---------- show case ---------- */
+.toolbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:28px}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 16px;font-size:.88rem;
+  cursor:pointer;color:var(--ink-2);font-family:inherit;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(91,61,245,.22)}
+.search-box{margin-left:auto;display:flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 14px}
+.search-box input{border:0;outline:none;font-family:inherit;font-size:.9rem;background:transparent;width:190px;color:var(--ink)}
+.search-box span{color:var(--brand-dark);font-size:.95rem}
+.works{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.work{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s;display:flex;flex-direction:column;
+}
+.work:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover)}
+.work .thumb{position:relative;overflow:hidden;aspect-ratio:16/10;background:#ddd}
+.work .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .45s}
+.work:hover .thumb img{transform:scale(1.05)}
+.work .badge{position:absolute;top:10px;left:10px;background:rgba(28,26,46,.76);color:#fff;font-size:.72rem;padding:3px 10px;border-radius:999px}
+.work .body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.work .body h3{font-size:1rem}
+.work .body p{font-size:.88rem;color:var(--ink-2);flex:1}
+.work .foot{display:flex;align-items:center;justify-content:space-between;font-size:.8rem;color:var(--ink-2);border-top:1px dashed var(--line);padding-top:10px}
+.likes{
+  border:0;background:transparent;font-family:inherit;font-size:.82rem;color:var(--ink-2);cursor:pointer;
+  display:inline-flex;align-items:center;gap:5px;padding:4px 8px;border-radius:8px;transition:background .2s,color .2s;
+}
+.likes:hover{background:var(--brand-soft);color:var(--brand-dark)}
+.likes.on{color:var(--accent);font-weight:700}
+.no-result{display:none;padding:28px;text-align:center;color:var(--ink-2);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+/* ---------- split / timeline ---------- */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);width:100%;object-fit:cover}
+.steps{list-style:none;display:grid;gap:16px;counter-reset:s}
+.steps li{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px 14px 56px;
+  position:relative;color:var(--ink-2);font-size:.94rem;box-shadow:var(--shadow);
+}
+.steps li::before{
+  counter-increment:s;content:counter(s);position:absolute;left:16px;top:14px;
+  width:26px;height:26px;border-radius:8px;background:var(--brand-soft);color:var(--brand-dark);
+  display:grid;place-items:center;font-weight:800;font-size:.85rem;
+}
+.steps li strong{color:var(--ink);display:block;font-size:.98rem}
+/* ---------- faq ---------- */
+.faq{display:grid;gap:12px;max-width:860px}
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;overflow:hidden}
+.faq-item button{
+  width:100%;text-align:left;background:transparent;border:0;padding:15px 18px;font-size:.97rem;font-weight:600;
+  font-family:inherit;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:14px;align-items:center;
+}
+.faq-item button:hover{background:#faf9ff}
+.faq-item button .sign{color:var(--brand);font-size:1.15rem;transition:transform .25s;flex:0 0 auto}
+.faq-item.open button .sign{transform:rotate(45deg)}
+.faq-item .a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--ink-2);font-size:.92rem}
+.faq-item .a p{padding:0 18px 16px}
+/* ---------- newsletter ---------- */
+.panel{
+  background:linear-gradient(135deg,#2a1a8f,var(--brand) 55%,#8a4dff);
+  color:#fff;border-radius:24px;padding:44px clamp(24px,5vw,56px);box-shadow:0 20px 50px rgba(58,34,201,.25);
+}
+.panel h2{color:#fff}
+.panel p{color:rgba(255,255,255,.86);max-width:60ch;margin-bottom:22px}
+.form-row{display:flex;flex-wrap:wrap;gap:12px}
+.form-row input{
+  flex:1 1 240px;padding:13px 18px;border-radius:12px;border:1px solid rgba(255,255,255,.32);
+  background:rgba(255,255,255,.12);color:#fff;font-family:inherit;font-size:.95rem;outline:none;
+}
+.form-row input::placeholder{color:rgba(255,255,255,.68)}
+.form-row input:focus{border-color:#fff;background:rgba(255,255,255,.2)}
+.form-row .btn-primary{background:#fff;color:var(--brand-dark);box-shadow:none}
+.form-row .btn-primary:hover{background:#f2efff;color:var(--brand-dark)}
+.form-msg{margin-top:14px;font-size:.9rem;min-height:1.4em;color:#ffe6a8}
+/* ---------- footer ---------- */
+footer{background:#191631;color:#c8c4e6;padding:56px 0 28px;font-size:.9rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px;margin-bottom:36px}
+footer h4{color:#fff;font-size:.95rem;margin-bottom:12px;letter-spacing:1px}
+footer a{color:#c8c4e6;display:inline-block;padding:3px 0}
+footer a:hover{color:#fff;text-decoration:none}
+.foot-brand p{max-width:34ch;color:#a9a4cc;margin-top:10px;font-size:.88rem}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.1);padding-top:20px;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;color:#8f8ab5;font-size:.82rem}
+/* ---------- toast / top ---------- */
+#toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);background:#1c1a2e;color:#fff;
+  padding:11px 22px;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:200;box-shadow:0 10px 30px rgba(0,0,0,.3);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#topBtn{
+  position:fixed;right:22px;bottom:26px;width:46px;height:46px;border-radius:50%;border:0;
+  background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;opacity:0;pointer-events:none;
+  transition:opacity .3s,transform .3s;box-shadow:0 10px 24px rgba(91,61,245,.36);z-index:150;
+}
+#topBtn.show{opacity:1;pointer-events:auto}
+#topBtn:hover{transform:translateY(-3px);background:var(--brand-dark)}
+/* ---------- responsive ---------- */
+@media(max-width:1024px){
+  .hero-grid,.split{grid-template-columns:1fr;gap:34px}
+  .grid-3,.works{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .hero-card{transform:none;max-width:520px}
+}
+@media(max-width:768px){
+  section{padding:56px 0}
+  .burger{display:flex}
+  .nav-links{
+    position:absolute;top:64px;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:10px 16px 18px;gap:2px;
+    display:none;box-shadow:0 16px 30px rgba(28,26,46,.1);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:12px;border-radius:10px}
+  .nav-cta{text-align:center;margin-top:6px}
+  .grid-3,.works,.grid-2{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%;flex:1}
+  .hero{padding:44px 0 52px}
+  .hero-stats{gap:20px}
+  .panel{padding:32px 22px;border-radius:18px}
+  .foot-grid{grid-template-columns:1fr;gap:22px}
+}
+@media(prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<meta name="theme-color" content="#5b3df5">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"91魔改短剧",
+      "url":"https://www.91mogai.example.com/",
+      "description":"专注短剧二次创作的创意社区，汇集魔改剧情、创意剪辑、角色重塑与高能名场面再造。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Organization",
+      "name":"91魔改短剧",
+      "url":"https://www.91mogai.example.com/",
+      "description":"短剧二次创作爱好者社区与作品展示平台",
+      "foundingDate":"2022"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"什么是魔改短剧？","acceptedAnswer":{"@type":"Answer","text":"魔改短剧是在原有短剧素材基础上，通过重新剪辑、改写剧情走向、重塑角色设定等方式进行的二次创作，让熟悉的故事呈现新的情绪与结局。"}},
+        {"@type":"Question","name":"新手可以参与创作吗？","acceptedAnswer":{"@type":"Answer","text":"可以。社区提供从素材整理、脚本拆解到节奏剪辑的入门指引，新手可以先从单场戏改写练起，再逐步尝试完整的魔改剧情。"}},
+        {"@type":"Question","name":"作品会被收录展示吗？","acceptedAnswer":{"@type":"Answer","text":"符合原创与合规要求的作品会进入每周精选与专题策展，优秀作品还会获得社区推荐位与创作访谈机会。"}}
+      ]
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header>
+  <nav class="wrap nav" aria-label="主导航">
+    <a class="logo" href="#top" aria-label="91魔改短剧 首页">
+      <span class="mark" aria-hidden="true">91</span>
+      <span class="name">91魔改短剧</span>
+    </a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="nav-links" id="navLinks">
+      <a href="#about">社区定位</a>
+      <a href="#works">魔改作品</a>
+      <a href="#craft">创作方法</a>
+      <a href="#picks">本周精选</a>
+      <a href="#faq">常见问题</a>
+      <a class="nav-cta" href="#join">加入创作</a>
+    </div>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">二次创作 · 创意剪辑 · 剧情再造</span>
+        <h1>91魔改短剧：把熟悉的剧情<em>改出新意</em></h1>
+        <p>91魔改短剧是一个围绕短剧二次创作展开的创意社区。我们关注魔改剧情、角色重塑与高能名场面的重新编排，让同一段素材在重新剪辑与改写之后，长出完全不同的情绪走向。这里既有完整成片的展示，也有脚本拆解、节奏笔记与灵感交换。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览魔改作品</a>
+          <a class="btn btn-ghost" href="#craft">看创作方法</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>3,800+</strong><span>投稿魔改作品</span></div>
+          <div><strong>126</strong><span>期主题策展</span></div>
+          <div><strong>19万</strong><span>月度互动人次</span></div>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=900&q=70" alt="剪辑工作室中的多屏显示器与短剧魔改剪辑时间线">
+        <div class="cap">
+          <span>本期主题 · 反差结局</span>
+          <span class="tag">策展中</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="wrap">
+      <span class="eyebrow">社区定位</span>
+      <h2>为短剧二次创作保留一个认真讨论的地方</h2>
+      <p class="lead">短剧节奏快、信息密，天然适合被重新拆解。91魔改短剧希望把这种拆解做得更有章法：不是简单拼接，而是从人物动机、情绪落点与镜头语言出发，做出经得起反复观看的魔改作品。</p>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">01</div>
+          <h3>剧情魔改</h3>
+          <p>保留原素材的表演张力，重写人物关系与关键选择。把意难平的支线扶正，把过快收尾的段落放慢，让反派的动机有迹可循，让主角的犹豫变得可信。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">02</div>
+          <h3>创意剪辑</h3>
+          <p>从卡点、调色到音效叠加，剪辑不只是拼接，更是情绪的再分配。同一场戏在换过配乐与镜头顺序之后，可以让观众产生完全相反的解读。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">03</div>
+          <h3>角色重塑</h3>
+          <p>配角可以成为叙事中心，冷面角色也可以有柔软的一面。我们鼓励用极少的台词改写，配合眼神与停顿，让角色的性格层次被重新看见。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORKS -->
+  <section id="works">
+    <div class="wrap">
+      <span class="eyebrow">魔改作品</span>
+      <h2>正在被讨论的魔改短剧作品</h2>
+      <p class="lead">按主题筛选你想看的方向，也可以直接用关键词搜索标题与简介。每一次点赞都会被记录下来，帮助你快速找回喜欢过的魔改思路。</p>
+
+      <div class="toolbar" role="group" aria-label="作品筛选">
+        <button class="chip" data-tag="全部" aria-pressed="true">全部</button>
+        <button class="chip" data-tag="剧情改写" aria-pressed="false">剧情改写</button>
+        <button class="chip" data-tag="反转结局" aria-pressed="false">反转结局</button>
+        <button class="chip" data-tag="角色重塑" aria-pressed="false">角色重塑</button>
+        <button class="chip" data-tag="节奏重剪" aria-pressed="false">节奏重剪</button>
+        <label class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <input type="search" id="searchInput" placeholder="搜索作品标题或简介" aria-label="搜索魔改短剧作品">
+        </label>
+      </div>
+
+      <div class="works" id="worksGrid">
+        <article class="work" data-tag="反转结局" data-text="她把退婚书折成了纸飞机 退婚 豪门 反转 女主 成长">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=700&q=70" alt="魔改短剧《退婚书折成纸飞机》中女主角在窗边折纸的镜头">
+            <span class="badge">反转结局</span>
+          </div>
+          <div class="body">
+            <h3>她把退婚书折成了纸飞机</h3>
+            <p>原著里逆来顺受的女主被重新写成了先转身的人。退婚现场保留全部原台词，只把最后一句换成沉默，情绪立刻倒转。</p>
+            <div class="foot">
+              <button class="likes" aria-pressed="false">♡ <span class="num">328</span></button>
+              <span>林见夏 · 4分12秒</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-tag="剧情改写" data-text="给反派补一场雨夜戏 反派 动机 雨夜 人物弧光">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=70" alt="魔改短剧《给反派补一场雨夜戏》的雨夜街景氛围画面">
+            <span class="badge">剧情改写</span>
+          </div>
+          <div class="body">
+            <h3>给反派补一场雨夜戏</h3>
+            <p>用三段原本被剪掉的背影镜头，补出反派做选择之前的犹豫。没有新增一句台词，观众却开始理解他为什么要那样做。</p>
+            <div class="foot">
+              <button class="likes" aria-pressed="false">♡ <span class="num">512</span></button>
+              <span>周砚白 · 6分08秒</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-tag="角色重塑" data-text="冷面秘书的三次低头 秘书 群像 细节 表演 暗线">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=700&q=70" alt="魔改短剧《冷面秘书的三次低头》中会议室群像的紧张氛围">
+            <span class="badge">角色重塑</span>
+          </div>
+          <div class="body">
+            <h3>冷面秘书的三次低头</h3>
+            <p>把主线之外的三次低头剪成一条暗线，原本工具人式的配角有了完整情绪弧。结尾处多加的零秒留白，是全片最被讨论的地方。</p>
+            <div class="foot">
+              <button class="likes" aria-pressed="false">♡ <span class="num">276</span></button>
+              <span>苏未晚 · 5分20秒</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-tag="节奏重剪" data-text="把三十六集压成一首歌 混剪 卡点 高能 名场面 音乐">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=700&q=70" alt="魔改短剧《把三十六集压成一首歌》中音乐卡点剪辑的舞台画面">
+            <span class="badge">节奏重剪</span>
+          </div>
+          <div class="body">
+            <h3>把三十六集压成一首歌</h3>
+            <p>按鼓点重排全部高能片段，情绪从压抑一路推到爆发。最难的部分不是卡点，而是让没看过原剧的人也能读懂人物关系。</p>
+            <div class="foot">
+              <button class="likes" aria-pressed="false">♡ <span class="num">704</span></button>
+              <span>阿岚剪辑室 · 3分36秒</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-tag="剧情改写" data-text="让她在第三集就说出真相 提前揭示 悬念 叙事结构 重剪">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1493804714600-6edb1cd93080?auto=format&fit=crop&w=700&q=70" alt="魔改短剧《让她在第三集就说出真相》中的城市夜景与独白场景">
+            <span class="badge">剧情改写</span>
+          </div>
+          <div class="body">
+            <h3>让她在第三集就说出真相</h3>
+            <p>把悬念提前引爆，之后用原本属于支线的线索填补空位。叙事顺序一换，观众的注意力就从猜真相转向看她如何收场。</p>
+            <div class="foot">
+              <button class="likes" aria-pressed="false">♡ <span class="num">389</span></button>
+              <span>南岸工作室 · 7分44秒</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-tag="反转结局" data-text="兄弟对坐的第整整一分钟 兄弟 对峙 静默 结局 重写">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=700&q=70" alt="魔改短剧《兄弟对坐的整整一分钟》中两人对坐不语的紧张气氛">
+            <span class="badge">反转结局</span>
+          </div>
+          <div class="body">
+            <h3>兄弟对坐的整整一分钟</h3>
+            <p>原剧用大段争吵收尾，这版把声音全部抽走，只留呼吸与杯壁轻响。一分钟后谁先开口，成了评论区争论最久的问题。</p>
+            <div class="foot">
+              <button class="likes" aria-pressed="false">♡ <span class="num">451</span></button>
+              <span>旧灯光 · 4分01秒</span>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的魔改作品，换个关键词试试，例如「反转」「反派」或「卡点」。</p>
+    </div>
+  </section>
+
+  <!-- CRAFT -->
+  <section id="craft">
+    <div class="wrap split">
+      <div>
+        <span class="eyebrow">创作方法</span>
+        <h2>一条魔改短剧从灵感到成片的四步</h2>
+        <p style="color:var(--ink-2);margin-bottom:22px">很多新手以为魔改短剧的难点在软件，其实更在前面：你得先想清楚这次改写要解决什么问题。是让动机更顺，还是让结局更痛？方向定了，剪辑才有取舍。</p>
+        <ol class="steps">
+          <li><strong>确定一个明确的改写命题</strong>先写下一句话：如果这个人做了另一个选择，会怎样。命题越具体，后面的素材挑选越省力。</li>
+          <li><strong>拆解原素材的情绪节点</strong>把原剧的关键停顿、眼神与台词标出来，标注哪些必须保留，哪些可以置换顺序。</li>
+          <li><strong>用剪辑重建因果</strong>换配乐、换景别、换留白，逐步验证新的因果链是否成立，避免只靠字幕解释。</li>
+          <li><strong>回看与删减</strong>成片最好比初剪短一成，把解释性的镜头删掉，留给观众自己完成理解。</li>
+        </ol>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1536240478700-b869070f9279?auto=format&fit=crop&w=900&q=70" alt="魔改短剧创作时使用的剪辑台与分层时间线界面">
+      </div>
+    </div>
+  </section>
+
+  <!-- PICKS -->
+  <section id="picks">
+    <div class="wrap">
+      <span class="eyebrow">本周精选</span>
+      <h2>围绕魔改短剧的观察与笔记</h2>
+      <p class="lead">除了成片，我们也记录创作过程中的判断。下面这些笔记来自社区成员的公开分享，讨论的是魔改短剧里最常被忽略的细节。</p>
+      <div class="grid-2">
+        <article class="card">
+          <span class="tag">节奏观察</span>
+          <h3>为什么有的魔改一开场就让人留下</h3>
+          <p>前八秒决定了观众是否愿意继续看。有效的做法不是把最炸的镜头堆在前面，而是先给一个未完成的动作，让人产生“接下来会发生什么”的疑问。很多优秀的魔改短剧会把原剧的结尾画面移到开头，作为一次无声的预告，再用正片去回答它。</p>
+        </article>
+        <article class="card">
+          <span class="tag">人物弧光</span>
+          <h3>配角的沉默比台词更有力量</h3>
+          <p>在短剧素材里，配角往往只有几个反应镜头。把这些镜头按情绪强弱重新排列，就能形成一条独立暗线。当主角在台前争执时，背景里那个欲言又止的人，反而成了整条魔改短剧的情感锚点。克制，比增加台词更有效。</p>
+        </article>
+        <article class="card">
+          <span class="tag">结构实验</span>
+          <h3>倒叙不是花招，是重新分配悬念</h3>
+          <p>如果结局先出现，观众的关注点会从“结果”转向“过程”。这对魔改短剧尤其友好，因为原素材的表演强度往往集中在中段。把结果提到前面，中段的每一次对视都会被重新解读，原本平淡的对话也会带上宿命感。</p>
+        </article>
+        <article class="card">
+          <span class="tag">声音设计</span>
+          <h3>换一首配乐，等于换一个立场</h3>
+          <p>同一场争执，配上弦乐是委屈，配上低频鼓点是压迫。魔改短剧里常见的失误是配乐盖过表演，让观众听不清台词的停顿。建议先静音看一遍，确认镜头本身已经能传递情绪，再加入声音作为放大而不是替代。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <span class="eyebrow">常见问题</span>
+      <h2>关于91魔改短剧的常见疑问</h2>
+      <p class="lead">如果你刚接触短剧二次创作，下面这些问题可能正好对应你的第一步。</p>
+      <div class="faq">
+        <div class="faq-item">
+          <button aria-expanded="false">什么是魔改短剧？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="a"><p>魔改短剧是在原有短剧素材的基础上，通过重新剪辑、改写剧情走向、重塑角色设定等方式进行的二次创作。它的目标不是推翻原作，而是提出一个新的可能性，让熟悉的故事呈现不同的情绪与结局。</p></div>
+        </div>
+        <div class="faq-item">
+          <button aria-expanded="false">完全没剪过视频，可以参与吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="a"><p>可以。建议从单场戏开始，只改写一个决定或一句台词，先熟悉素材整理与基础剪切。社区的方法笔记覆盖了从选题到成片的完整路径，新手不必一上来就做整段魔改剧情。</p></div>
+        </div>
+        <div class="faq-item">
+          <button aria-expanded="false">作品怎样进入精选与策展？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="a"><p>每周会依据创意方向、叙事完整度与互动反馈进行筛选。符合原创与合规要求的作品会进入专题策展，优秀的魔改短剧还会获得创作访谈与推荐位展示机会。</p></div>
+        </div>
+        <div class="faq-item">
+          <button aria-expanded="false">社区更看重技巧还是想法？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="a"><p>两者都重要，但想法优先。一个清晰的改写命题，即使剪辑朴素也能打动人；反之，炫技式的卡点如果没有叙事支撑，很难让人记住。91魔改短剧的评选标准里，创意方向始终占主要权重。</p></div>
+        </div>
+        <div class="faq-item">
+          <button aria-expanded="false">可以同时投稿多个方向吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="a"><p>可以。我们鼓励创作者在不同主题之间尝试，比如同一段素材分别做一次反转结局与一次节奏重剪，对比两种处理带来的情绪差异，这也是社区里很受欢迎的练习方式。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOIN -->
+  <section id="join">
+    <div class="wrap">
+      <div class="panel">
+        <h2>加入91魔改短剧创作计划</h2>
+        <p>留下你的邮箱，我们会发送本周的主题命题、素材整理清单与剪辑节奏模板。每期一个具体问题，帮你在一次练习里完成一条完整的魔改短剧。</p>
+        <form class="form-row" id="joinForm" novalidate>
+          <input type="email" id="emailInput" placeholder="请输入你的邮箱地址" aria-label="邮箱地址" required>
+          <button class="btn btn-primary" type="submit">订阅创作通讯</button>
+        </form>
+        <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <h4>91魔改短剧</h4>
+        <p>专注短剧二次创作的创意社区，围绕魔改剧情、创意剪辑与角色重塑，记录每一次让故事重新生长的尝试。</p>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <a href="#about">社区定位</a><br>
+        <a href="#works">魔改作品</a><br>
+        <a href="#craft">创作方法</a><br>
+        <a href="#picks">本周精选</a>
+      </div>
+      <div>
+        <h4>参与方式</h4>
+        <a href="#join">订阅通讯</a><br>
+        <a href="#faq">常见问题</a><br>
+        <a href="#works">作品检索</a>
+      </div>
+      <div>
+        <h4>关于本站</h4>
+        <a href="#top">返回顶部</a><br>
+        <a href="#about">创作理念</a><br>
+        <a href="#picks">编辑笔记</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 91魔改短剧 · 短剧二次创作社区</span>
+      <span>本站内容为创意展示与讨论，尊重原作版权</span>
+    </div>
+  </div>
+</footer>
+
+<button id="topBtn" aria-label="回到页面顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var burger = document.getElementById('burger');
+  var navLinks = document.getElementById('navLinks');
+  if (burger && navLinks){
+    burger.addEventListener('click', function(){
+      var open = navLinks.classList.toggle('open');
+      burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+      burger.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+    });
+    navLinks.addEventListener('click', function(e){
+      if (e.target.tagName === 'A'){
+        navLinks.classList.remove('open');
+        burger.setAttribute('aria-expanded','false');
+      }
+    });
+  }
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    if(!toast) return;
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 点赞数字变化 ---------- */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('.likes');
+    if(!btn) return;
+    var numEl = btn.querySelector('.num');
+    var n = parseInt(numEl.textContent, 10) || 0;
+    var on = btn.getAttribute('aria-pressed') === 'true';
+    if (on){
+      btn.setAttribute('aria-pressed','false');
+      btn.classList.remove('on');
+      numEl.textContent = Math.max(0, n - 1);
+    } else {
+      btn.setAttribute('aria-pressed','true');
+      btn.classList.add('on');
+      numEl.textContent = n + 1;
+      showToast('已点赞，这条魔改短剧的灵感被记住了');
+    }
+  });
+
+  /* ---------- 作品筛选 + 搜索 ---------- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var works = Array.prototype.slice.call(document.querySelectorAll('.work'));
+  var searchInput = document.getElementById('searchInput');
+  var noResult = document.getElementById('noResult');
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var q = (searchInput && searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    works.forEach(function(w){
+      var tagOk = (activeTag === '全部') || (w.getAttribute('data-tag') === activeTag);
+      var text = ((w.getAttribute('data-text') || '') + ' ' + w.textContent).toLowerCase();
+      var qOk = !q || text.indexOf(q) !== -1;
+      var show = tagOk && qOk;
+      w.style.display = show ? '' : 'none';
+      if (show) visible++;
+    });
+    if (noResult) noResult.style.display = visible ? 'none' : 'block';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      activeTag = chip.getAttribute('data-tag') || '全部';
+      chips.forEach(function(c){ c.setAttribute('aria-pressed', c === chip ? 'true' : 'false'); });
+      applyFilter();
+    });
+  });
+
+  if (searchInput){
+    searchInput.addEventListener('input', applyFilter);
+  }
+
+  /* ---------- FAQ 展开折叠 ---------- */
+  var faqButtons = document.querySelectorAll('.faq-item button');
+  Array.prototype.forEach.call(faqButtons, function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var panel = item.querySelector('.a');
+      var isOpen = item.classList.contains('open');
+      // 关闭其他项，保持单开
+      Array.prototype.forEach.call(document.querySelectorAll('.faq-item.open'), function(other){
+        if (other !== item){
+          other.classList.remove('open');
+          var ob = other.querySelector('button');
+          if (ob) ob.setAttribute('aria-expanded','false');
+          var oa = other.querySelector('.a');
+          if (oa) oa.style.maxHeight = '0px';
+        }
+      });
+      if (isOpen){
+        item.classList.remove('open');
+        btn.setAttribute('aria-expanded','false');
+        panel.style.maxHeight = '0px';
+      } else {
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded','true');
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* ---------- 订阅表单反馈 ---------- */
+  var joinForm = document.getElementById('joinForm');
+  var emailInput = document.getElementById('emailInput');
+  var formMsg = document.getElementById('formMsg');
+  if (joinForm){
+    joinForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      var v = (emailInput.value || '').trim();
+      var ok = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
+      if (!ok){
+        formMsg.style.color = '#ffd9a6';
+        formMsg.textContent = '请填写正确的邮箱地址，示例：name@example.com';
+        emailInput.focus();
+        return;
+      }
+      formMsg.style.color = '#c9ffd8';
+      formMsg.textContent = '订阅成功，下一期「反差结局」命题与素材清单将发送至 ' + v;
+      joinForm.reset();
+      showToast('订阅成功，感谢加入创作计划');
+    });
+  }
+
+  /* ---------- 回到顶部 + 显示状态 ---------- */
+  var topBtn = document.getElementById('topBtn');
+  function onScroll(){
+    if (window.scrollY > 480){ topBtn.classList.add('show'); }
+    else { topBtn.classList.remove('show'); }
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- 初始筛选 ---------- */
+  applyFilter();
+})();
+</script>
+</body>
+</html>
