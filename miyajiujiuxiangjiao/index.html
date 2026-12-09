@@ -1,0 +1,756 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>蜜芽久久香蕉_蜜芽久久香蕉品牌故事_蜜芽久久香蕉生活方式</title>
+<meta name="description" content="蜜芽久久香蕉，一个专注成熟风味与慢节奏生活的食品品牌，讲述蜜芽久久香蕉从产地挑选、风味研发到餐桌搭配的品牌故事与日常灵感。">
+<meta name="keywords" content="蜜芽久久香蕉,蜜芽久久香蕉品牌故事,蜜芽久久香蕉生活方式">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+  :root{
+    --brand:#e0a02c;
+    --brand-deep:#a86a12;
+    --brand-soft:#fdf3df;
+    --ink:#2b2418;
+    --ink-2:#5c5343;
+    --line:#e6ddca;
+    --paper:#fffdf8;
+    --accent:#3f6f5b;
+    --accent-soft:#e8f1ec;
+    --radius:16px;
+    --shadow:0 10px 30px rgba(120,90,30,.10);
+    --maxw:1160px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--paper);
+    line-height:1.75;
+    font-size:16px;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:inherit;text-decoration:none}
+  h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+  h1{font-size:clamp(1.7rem,4.2vw,2.9rem);letter-spacing:.02em}
+  h2{font-size:clamp(1.35rem,2.8vw,2rem)}
+  h3{font-size:clamp(1.05rem,1.8vw,1.25rem)}
+  p{margin:0 0 1em;color:var(--ink-2)}
+  .wrap{width:92%;max-width:var(--maxw);margin:0 auto}
+  .tag{display:inline-block;font-size:.78rem;letter-spacing:.12em;color:var(--brand-deep);background:var(--brand-soft);border:1px solid #f0debc;padding:.25em .9em;border-radius:999px;margin-bottom:.8em}
+  .btn{
+    display:inline-flex;align-items:center;gap:.5em;
+    background:var(--brand);color:#fff;border:none;cursor:pointer;
+    padding:.7em 1.5em;border-radius:999px;font-size:.95rem;font-weight:600;
+    transition:transform .18s ease, box-shadow .18s ease, background .18s ease;
+  }
+  .btn:hover{background:var(--brand-deep);box-shadow:0 8px 20px rgba(168,106,18,.28);transform:translateY(-2px)}
+  .btn:focus-visible,.nav-link:focus-visible,.tab:focus-visible,.faq-q:focus-visible,.icon-btn:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+  .btn-ghost{background:transparent;color:var(--brand-deep);border:1.5px solid var(--brand)}
+
+  /* header */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,253,248,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0}
+  .logo{display:flex;align-items:center;gap:.55rem;font-weight:700;font-size:1.1rem;color:var(--brand-deep);letter-spacing:.02em}
+  .logo .dot{width:26px;height:26px;border-radius:50%;background:radial-gradient(circle at 32% 30%,#ffe08a,var(--brand) 70%);box-shadow:0 0 0 4px var(--brand-soft)}
+  nav.main{display:flex;align-items:center;gap:.2rem;flex-wrap:wrap}
+  .nav-link{padding:.45em .8em;border-radius:999px;font-size:.92rem;color:var(--ink-2);transition:background .18s,color .18s}
+  .nav-link:hover,.nav-link[aria-current="true"]{background:var(--brand-soft);color:var(--brand-deep)}
+  .nav-toggle{display:none;background:none;border:1.5px solid var(--line);border-radius:10px;padding:.4em .6em;cursor:pointer;font-size:1.05rem;color:var(--ink)}
+  @media (max-width:860px){
+    .nav-toggle{display:block}
+    nav.main{
+      position:absolute;left:0;right:0;top:100%;
+      background:var(--paper);border-bottom:1px solid var(--line);
+      flex-direction:column;align-items:stretch;padding:.6rem 4%;
+      max-height:0;overflow:hidden;opacity:0;transition:max-height .3s ease,opacity .25s ease;
+    }
+    nav.main.open{max-height:420px;opacity:1}
+    .nav-link{padding:.7em .9em}
+  }
+
+  /* hero */
+  .hero{padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,5vw,3.6rem);background:linear-gradient(165deg,#fffdf8 0%,#fdf3df 62%,#f6ecd7 100%);position:relative;overflow:hidden}
+  .hero::after{content:"";position:absolute;right:-140px;top:-120px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle at 30% 30%,rgba(224,160,44,.28),rgba(224,160,44,0) 70%)}
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;position:relative;z-index:1}
+  .hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);color:var(--ink-2);max-width:34em}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.2rem}
+  .hero-figure{position:relative;border-radius:calc(var(--radius) + 8px);overflow:hidden;box-shadow:var(--shadow)}
+  .hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+  .badge-float{
+    position:absolute;left:14px;bottom:14px;background:rgba(255,253,248,.94);
+    border:1px solid var(--line);border-radius:14px;padding:.6em .95em;font-size:.85rem;font-weight:600;color:var(--brand-deep);
+    box-shadow:var(--shadow)
+  }
+  @media (max-width:820px){
+    .hero-grid{grid-template-columns:1fr}
+  }
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.4rem}
+  .stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.1rem;text-align:center}
+  .stat b{display:block;font-size:1.5rem;color:var(--brand-deep);letter-spacing:.01em}
+  .stat span{font-size:.82rem;color:var(--ink-2)}
+  @media (max-width:640px){.stats{grid-template-columns:repeat(2,1fr)}}
+
+  section{padding:clamp(2.6rem,6vw,4.4rem) 0}
+  .sec-head{max-width:44em;margin-bottom:2rem}
+  .sec-head p{margin-bottom:0}
+
+  /* story */
+  .story-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+  .story-grid img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover;width:100%}
+  .timeline{list-style:none;padding:0;margin:1.4rem 0 0;border-left:2px solid var(--line)}
+  .timeline li{position:relative;padding:0 0 1.1rem 1.4rem}
+  .timeline li::before{content:"";position:absolute;left:-7px;top:.45em;width:12px;height:12px;border-radius:50%;background:var(--brand);box-shadow:0 0 0 4px var(--brand-soft)}
+  .timeline b{color:var(--ink);display:block;font-size:.95rem}
+  .timeline span{font-size:.88rem;color:var(--ink-2)}
+  @media (max-width:820px){.story-grid{grid-template-columns:1fr}}
+
+  /* products / cards */
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+  .card{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;display:flex;flex-direction:column;
+    transition:transform .22s ease, box-shadow .22s ease, border-color .22s ease;
+  }
+  .card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#eddbb8}
+  .card img{aspect-ratio:16/11;object-fit:cover;width:100%}
+  .card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1}
+  .card-body h3{margin-bottom:.35em}
+  .card-body p{font-size:.92rem;flex:1}
+  .card-meta{display:flex;justify-content:space-between;align-items:center;font-size:.85rem;color:var(--ink-2);border-top:1px dashed var(--line);padding-top:.8rem;margin-top:.6rem}
+  .icon-btn{background:var(--brand-soft);border:1px solid #f0debc;border-radius:999px;padding:.3em .8em;font-size:.82rem;color:var(--brand-deep);cursor:pointer;transition:background .18s,color .18s,transform .18s}
+  .icon-btn:hover{background:var(--brand);color:#fff}
+  .icon-btn.active{background:var(--accent);border-color:var(--accent);color:#fff}
+  @media (max-width:960px){.cards{grid-template-columns:repeat(2,1fr)}}
+  @media (max-width:600px){.cards{grid-template-columns:1fr}}
+
+  /* filter bar */
+  .filters{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem}
+  .tab{
+    background:#fff;border:1.5px solid var(--line);border-radius:999px;
+    padding:.45em 1.1em;font-size:.9rem;color:var(--ink-2);cursor:pointer;
+    transition:background .18s,color .18s,border-color .18s;
+  }
+  .tab:hover{border-color:var(--brand);color:var(--brand-deep)}
+  .tab.active{background:var(--brand);border-color:var(--brand);color:#fff}
+  .search-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.4rem}
+  .search-row input{
+    flex:1 1 240px;padding:.7em 1em;border:1.5px solid var(--line);border-radius:999px;
+    font-size:.95rem;font-family:inherit;background:#fff;color:var(--ink);
+  }
+  .search-row input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 4px var(--brand-soft)}
+  .filter-hint{font-size:.88rem;color:var(--accent);min-height:1.4em;margin:.2rem 0 1rem}
+  .empty{display:none;padding:2rem;text-align:center;color:var(--ink-2);border:1px dashed var(--line);border-radius:var(--radius)}
+
+  /* feature band */
+  .band{background:var(--accent-soft);border-top:1px solid #d5e5db;border-bottom:1px solid #d5e5db}
+  .band-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+  .band-item{background:#fff;border-radius:var(--radius);padding:1.4rem 1.3rem;border:1px solid #dbe9e1}
+  .band-item .num{font-size:1.6rem;font-weight:700;color:var(--accent);display:block;margin-bottom:.2em}
+  .band-item h3{margin-bottom:.3em}
+  .band-item p{font-size:.92rem;margin:0}
+  @media (max-width:820px){.band-grid{grid-template-columns:1fr}}
+
+  /* articles */
+  .articles{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+  .post{display:grid;grid-template-columns:150px 1fr;gap:1rem;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:.85rem;transition:box-shadow .2s,border-color .2s}
+  .post:hover{box-shadow:var(--shadow);border-color:#eddbb8}
+  .post img{border-radius:10px;aspect-ratio:1/1;object-fit:cover;width:100%}
+  .post h3{font-size:1rem;margin-bottom:.25em}
+  .post p{font-size:.88rem;margin:0 0 .4em}
+  .post small{color:var(--brand-deep);font-size:.8rem}
+  @media (max-width:900px){.articles{grid-template-columns:1fr}}
+  @media (max-width:480px){.post{grid-template-columns:1fr}.post img{aspect-ratio:16/9}}
+
+  /* FAQ */
+  .faq{max-width:52em}
+  .faq-item{border-bottom:1px solid var(--line)}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:none;cursor:pointer;
+    padding:1.05rem .2rem;font-size:1rem;font-weight:600;color:var(--ink);
+    display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+  }
+  .faq-q .mark{color:var(--brand-deep);font-size:1.2rem;transition:transform .25s ease;flex:none}
+  .faq-q[aria-expanded="true"] .mark{transform:rotate(45deg)}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+  .faq-a p{padding:0 .2rem 1.05rem;margin:0;font-size:.94rem}
+
+  /* CTA + footer */
+  .cta{background:linear-gradient(150deg,#fdf3df,#f8e7c4);border-radius:calc(var(--radius) + 8px);padding:clamp(1.8rem,4vw,3rem);text-align:center;box-shadow:var(--shadow)}
+  .cta h2{color:var(--brand-deep)}
+  .cta p{max-width:36em;margin:0 auto 1.4rem}
+  footer.site{background:#2b2418;color:#ded3bd;padding:3rem 0 1.6rem;margin-top:2rem}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:2rem}
+  footer.site h3{color:#fff;font-size:1rem;margin-bottom:.8em}
+  footer.site p,footer.site li{color:#bcae94;font-size:.9rem}
+  footer.site ul{list-style:none;padding:0;margin:0}
+  footer.site li{margin-bottom:.5em}
+  footer.site a:hover{color:var(--brand)}
+  .foot-bottom{border-top:1px solid #443a2a;margin-top:2.2rem;padding-top:1.2rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.8rem;font-size:.82rem;color:#9d9077}
+  @media (max-width:860px){.foot-grid{grid-template-columns:1fr 1fr}}
+  @media (max-width:520px){.foot-grid{grid-template-columns:1fr}}
+
+  #toTop{
+    position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;
+    background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.15rem;
+    box-shadow:0 8px 20px rgba(168,106,18,.32);opacity:0;pointer-events:none;
+    transition:opacity .25s,transform .25s;transform:translateY(10px);z-index:60;
+  }
+  #toTop.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+  #toast{
+    position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+    background:#2b2418;color:#fff;padding:.7em 1.3em;border-radius:999px;
+    font-size:.88rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;
+  }
+  #toast.show{opacity:1;transform:translate(-50%,0)}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap bar">
+    <a href="#top" class="logo"><span class="dot" aria-hidden="true"></span>蜜芽久久香蕉</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <a class="nav-link" href="#story">品牌故事</a>
+      <a class="nav-link" href="#flavor">风味系列</a>
+      <a class="nav-link" href="#ritual">日常仪式</a>
+      <a class="nav-link" href="#journal">灵感手记</a>
+      <a class="nav-link" href="#faq">常见问答</a>
+      <a class="nav-link" href="#contact">联系我们</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="tag">成熟风味 · 慢生活食礼</span>
+          <h1 id="heroTitle">蜜芽久久香蕉：把久等的甜，做成日常的仪式</h1>
+          <p class="lead">蜜芽久久香蕉是一个围绕成熟香蕉风味展开的食品品牌。我们相信，好味道值得等待——从果园里多挂几天的那串果，到厨房中慢慢烘出的香气，蜜芽久久香蕉想做的，是把这份“久一点”的耐心，交到每一个认真生活的人手上。</p>
+          <div class="hero-actions">
+            <a class="btn" href="#flavor">探索风味系列</a>
+            <a class="btn btn-ghost" href="#story">读品牌故事</a>
+          </div>
+        </div>
+        <figure class="hero-figure" style="margin:0">
+          <img src="https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?auto=format&fit=crop&w=1000&q=70" alt="蜜芽久久香蕉品牌展示的成熟香蕉果实与浅木色桌面" width="1000" height="750" loading="eager">
+          <figcaption class="badge-float">蜜芽久久香蕉 · 成熟度分级挑选</figcaption>
+        </figure>
+      </div>
+
+      <div class="stats" aria-label="蜜芽久久香蕉品牌数据">
+        <div class="stat"><b>12</b><span>年风味研发积累</span></div>
+        <div class="stat"><b>6</b><span>道成熟度分级</span></div>
+        <div class="stat"><b>38</b><span>城日常餐桌覆盖</span></div>
+        <div class="stat"><b>4.9</b><span>用户综合评分</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section id="story" aria-labelledby="storyTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Brand Story</span>
+        <h2 id="storyTitle">蜜芽久久香蕉，从“多等两天”开始</h2>
+        <p>蜜芽久久香蕉最早只是一间小型风味实验室。创始人林知遥在南方果园里发现，同一批香蕉多挂两天，香气会从清甜转为绵密，甜度并不暴涨，层次却完全不同。这份被忽略的“时间差”，成了蜜芽久久香蕉的起点。</p>
+      </div>
+
+      <div class="story-grid">
+        <div>
+          <p>品牌成立之初，蜜芽久久香蕉只做两件事：记录成熟度，研究搭配。我们把香蕉按表皮与手感分成六档，标注每种状态适合的吃法——青黄时切片入沙拉，带斑时压泥做烘焙，深香时煮成酱。蜜芽久久香蕉的每一款产品，都能追溯到某个具体的成熟度节点。</p>
+          <p>慢，不等于低效。蜜芽久久香蕉把等待拆解成可被解释的步骤：采收前的日照记录、运输中的温湿区间、到店后的醒果时长。这套方法如今写进了蜜芽久久香蕉的选品手册，也成了我们与果园长期合作的基础。</p>
+          <ol class="timeline">
+            <li><b>2014 · 风味实验室</b><span>蜜芽久久香蕉记录第一批成熟度样本，形成分级雏形。</span></li>
+            <li><b>2018 · 产地直连</b><span>与三片果园签订长期协议，蜜芽久久香蕉开始稳定采收。</span></li>
+            <li><b>2022 · 日常食礼</b><span>推出家庭分享装与轻食搭配盒，蜜芽久久香蕉进入更多城市。</span></li>
+            <li><b>2026 · 城市手记</b><span>蜜芽久久香蕉启动线下风味体验角，讲给更多人听。</span></li>
+          </ol>
+        </div>
+        <figure style="margin:0">
+          <img src="https://images.unsplash.com/photo-1603833665858-e61d17a86224?auto=format&fit=crop&w=900&q=70" alt="蜜芽久久香蕉果园中挂着成熟香蕉的植株与记录手册" width="900" height="720" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- FLAVOR -->
+  <section id="flavor" aria-labelledby="flavorTitle" style="background:#fffdf8">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Flavor Series</span>
+        <h2 id="flavorTitle">蜜芽久久香蕉的风味系列</h2>
+        <p>按成熟度与场景划分，蜜芽久久香蕉准备了四组产品方向。你可以按风味偏好筛选，也可以直接搜索你想要的吃法。</p>
+      </div>
+
+      <div class="search-row">
+        <input type="search" id="flavorSearch" placeholder="搜索风味，例如：烘焙、早餐、低甜…" aria-label="搜索蜜芽久久香蕉风味系列">
+        <button class="btn btn-ghost" id="searchClear" type="button">清空</button>
+      </div>
+
+      <div class="filters" role="group" aria-label="风味系列标签筛选">
+        <button class="tab active" data-filter="all" aria-pressed="true">全部</button>
+        <button class="tab" data-filter="烘焙" aria-pressed="false">烘焙</button>
+        <button class="tab" data-filter="早餐" aria-pressed="false">早餐</button>
+        <button class="tab" data-filter="零食" aria-pressed="false">零食</button>
+        <button class="tab" data-filter="分享" aria-pressed="false">分享</button>
+      </div>
+      <p class="filter-hint" id="filterHint" role="status" aria-live="polite"></p>
+
+      <div class="cards" id="flavorCards">
+        <article class="card" data-tags="烘焙 分享">
+          <img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?auto=format&fit=crop&w=800&q=70" alt="蜜芽久久香蕉深香香蕉泥与烘焙面包搭配" width="800" height="550" loading="lazy">
+          <div class="card-body">
+            <h3>深香香蕉泥 · 烘焙装</h3>
+            <p>选用带斑成熟的蜜芽久久香蕉压泥，质地绵密，适合做磅蛋糕、玛芬与松饼，甜味自然不抢戏。</p>
+            <div class="card-meta">
+              <span>适合：烘焙 分享</span>
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♡ 喜欢 <span class="like-num">0</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="早餐 零食">
+          <img src="https://images.unsplash.com/photo-1481349518771-20055b2a7b24?auto=format&fit=crop&w=800&q=70" alt="蜜芽久久香蕉切片与酸奶谷物组成的早餐碗" width="800" height="550" loading="lazy">
+          <div class="card-body">
+            <h3>晨光香蕉片 · 早餐装</h3>
+            <p>半熟切片低温烘干，保留清甜与一点弹性。撒进酸奶或燕麦碗，是蜜芽久久香蕉最常见的清晨打开方式。</p>
+            <div class="card-meta">
+              <span>适合：早餐 零食</span>
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♡ 喜欢 <span class="like-num">0</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="零食">
+          <img src="https://images.unsplash.com/photo-1528825871115-3581a5387919?auto=format&fit=crop&w=800&q=70" alt="蜜芽久久香蕉熟果串挂在浅色墙面前的静物" width="800" height="550" loading="lazy">
+          <div class="card-body">
+            <h3>久久果串 · 轻零食</h3>
+            <p>按成熟度分袋的小份果串，适合办公室与追剧时段。蜜芽久久香蕉建议在带斑后两天内享用，香气最完整。</p>
+            <div class="card-meta">
+              <span>适合：零食</span>
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♡ 喜欢 <span class="like-num">0</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="分享 烘焙">
+          <img src="https://images.unsplash.com/photo-1603052875302-d376b7c0638a?auto=format&fit=crop&w=800&q=70" alt="蜜芽久久香蕉家庭分享装与木质托盘陈列" width="800" height="550" loading="lazy">
+          <div class="card-body">
+            <h3>全家分享盒 · 食礼装</h3>
+            <p>四种成熟度各一小份，附一张搭配卡，适合周末下午茶或朋友来访。蜜芽久久香蕉把它当作最合适的见面礼。</p>
+            <div class="card-meta">
+              <span>适合：分享 烘焙</span>
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♡ 喜欢 <span class="like-num">0</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="早餐 分享">
+          <img src="https://images.unsplash.com/photo-1574226516831-e1dff420e43e?auto=format&fit=crop&w=800&q=70" alt="蜜芽久久香蕉与牛奶燕麦搭配的早餐场景" width="800" height="550" loading="lazy">
+          <div class="card-body">
+            <h3>早餐搭配盒 · 轻食装</h3>
+            <p>香蕉片、坚果与燕麦按比例分装，加水或牛奶即可。蜜芽久久香蕉希望忙碌的早上也能有一口认真。</p>
+            <div class="card-meta">
+              <span>适合：早餐 分享</span>
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♡ 喜欢 <span class="like-num">0</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="零食 烘焙">
+          <img src="https://images.unsplash.com/photo-1603833665858-e61d17a86224?auto=format&fit=crop&w=800&q=70" alt="蜜芽久久香蕉果酱与烘焙小点组合陈列" width="800" height="550" loading="lazy">
+          <div class="card-body">
+            <h3>慢煮香蕉酱 · 手作装</h3>
+            <p>小火慢煮到挂勺，不加多余糖分。抹吐司、配奶酪或淋在松饼上，都是蜜芽久久香蕉反复试验后的推荐。</p>
+            <div class="card-meta">
+              <span>适合：零食 烘焙</span>
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♡ 喜欢 <span class="like-num">0</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="flavorEmpty">没有找到匹配的蜜芽久久香蕉风味，换个关键词或点“全部”看看。</p>
+
+      <div style="margin-top:2rem;display:flex;gap:.8rem;flex-wrap:wrap">
+        <button class="btn" id="copyLink" type="button">复制本页链接</button>
+        <button class="btn btn-ghost" id="shareBtn" type="button">分享给朋友</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- RITUAL / band -->
+  <section id="ritual" class="band" aria-labelledby="ritualTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Daily Ritual</span>
+        <h2 id="ritualTitle">把蜜芽久久香蕉放进一天的三段时间</h2>
+        <p>我们不急着教你“怎么吃更好”，只分享蜜芽久久香蕉在真实生活里被用到的三个时刻。</p>
+      </div>
+      <div class="band-grid">
+        <div class="band-item">
+          <span class="num">07:30</span>
+          <h3>清晨 · 一片清甜</h3>
+          <p>半熟香蕉切片配酸奶，酸度与甜度互相收住。蜜芽久久香蕉的早餐装正是为此准备，赶时间也能三分钟完成。</p>
+        </div>
+        <div class="band-item">
+          <span class="num">15:00</span>
+          <h3>午后 · 一口有嚼劲</h3>
+          <p>工作间隙想要点甜，又不想太腻。蜜芽久久香蕉的轻零食分袋设计，一次一份，避免拆开后吃不完的尴尬。</p>
+        </div>
+        <div class="band-item">
+          <span class="num">20:30</span>
+          <h3>入夜 · 一炉香气</h3>
+          <p>周末夜里烤一盘香蕉玛芬，厨房的味道会替你说晚安。蜜芽久久香蕉的深香香蕉泥让新手也不容易失手。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOURNAL -->
+  <section id="journal" aria-labelledby="journalTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Journal</span>
+        <h2 id="journalTitle">蜜芽久久香蕉灵感手记</h2>
+        <p>关于成熟度、香气与搭配的日常记录，持续更新中。</p>
+      </div>
+      <div class="articles">
+        <article class="post">
+          <img src="https://images.unsplash.com/photo-1587132137056-bfbf0166836e?auto=format&fit=crop&w=600&q=70" alt="蜜芽久久香蕉成熟度对比与果皮斑点观察" width="600" height="600" loading="lazy">
+          <div>
+            <h3>看懂香蕉皮上的斑点，是蜜芽久久香蕉的第一课</h3>
+            <p>从零星一点到连成片，斑点是糖分转化的可见信号。蜜芽久久香蕉整理了六个阶段的手感与香气描述，帮你判断什么时候该吃、什么时候该做酱。</p>
+            <small>风味笔记 · 2026 年 11 月</small>
+          </div>
+        </article>
+
+        <article class="post">
+          <img src="https://images.unsplash.com/photo-1495147466023-ac5c588e2e94?auto=format&fit=crop&w=600&q=70" alt="蜜芽久久香蕉与咖啡、书桌组成的下午茶场景" width="600" height="600" loading="lazy">
+          <div>
+            <h3>香蕉和咖啡，为什么比想象中更合拍</h3>
+            <p>蜜芽久久香蕉的风味团队做过一轮盲测，发现深香香蕉的焦糖感能托住中浅烘咖啡的酸。我们把这个搭配写进了分享盒的卡片里。</p>
+            <small>搭配实验 · 2026 年 10 月</small>
+          </div>
+        </article>
+
+        <article class="post">
+          <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=600&q=70" alt="蜜芽久久香蕉烘焙成品面包与香蕉泥原料" width="600" height="600" loading="lazy">
+          <div>
+            <h3>一根香蕉能救回一块失败的面团吗</h3>
+            <p>答案是部分可以。蜜芽久久香蕉的烘焙笔记记录了香蕉泥的含水量对组织的影响，以及什么时候该加、加多少更稳妥。</p>
+            <small>厨房手记 · 2026 年 9 月</small>
+          </div>
+        </article>
+
+        <article class="post">
+          <img src="https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?auto=format&fit=crop&w=600&q=70" alt="蜜芽久久香蕉家庭分享装摆放在餐桌中央" width="600" height="600" loading="lazy">
+          <div>
+            <h3>从产地到你手里，蜜芽久久香蕉走了几步</h3>
+            <p>采收、分级、温控、醒果、分装，五步之间最长的等待发生在运输里。我们把每一段时长公开，是希望“新鲜”不只是一个形容词。</p>
+            <small>产地观察 · 2026 年 8 月</small>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle" style="background:#fffdf8">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">FAQ</span>
+        <h2 id="faqTitle">关于蜜芽久久香蕉，你可能想问</h2>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">蜜芽久久香蕉是水果品牌还是食品品牌？<span class="mark">＋</span></button>
+          <div class="faq-a"><p>蜜芽久久香蕉以成熟香蕉为风味核心，产品线覆盖鲜果分装、烘焙原料与小份零食，因此更接近“以香蕉为主角的食品品牌”。我们不只卖果，也在研究它被吃掉的每一种方式。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">收到后应该怎么保存？<span class="mark">＋</span></button>
+          <div class="faq-a"><p>蜜芽久久香蕉的产品会按成熟度标注建议食用窗口。果串类建议常温通风，烘焙用香蕉泥开封后冷藏并尽快用完。包装内附的搭配卡上也写有保存提示。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">你们如何保证成熟度分级的一致？<span class="mark">＋</span></button>
+          <div class="faq-a"><p>蜜芽久久香蕉采用手感、表皮斑点与香气三项交叉判断，并记录每批果的采收与运输时长。分级标准每季度复核一次，避免批次之间差异过大。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以定制送礼或企业采购吗？<span class="mark">＋</span></button>
+          <div class="faq-a"><p>可以。蜜芽久久香蕉的分享盒支持加印卡片与少量定制搭配，企业采购可搭配节令主题。请在联系我们板块留下需求，我们会给出可行的时间与数量范围。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">页面上的风味系列在哪里能买到？<span class="mark">＋</span></button>
+          <div class="faq-a"><p>蜜芽久久香蕉目前通过品牌直营点与部分城市合作门店提供，具体到货批次会随成熟度周期变化。可先在本页收藏感兴趣的风味，再联系客服确认当期供应。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT / CTA -->
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="cta">
+        <span class="tag">Stay in touch</span>
+        <h2 id="contactTitle">和蜜芽久久香蕉一起，慢一点吃</h2>
+        <p>留下你的想法、搭配灵感或采购需求。蜜芽久久香蕉会认真读完每一条消息，并在两个工作日内回复。</p>
+        <div style="display:flex;gap:.8rem;flex-wrap:wrap;justify-content:center">
+          <button class="btn" id="subscribeBtn" type="button">订阅风味手记</button>
+          <button class="btn btn-ghost" id="reportBtn" type="button">反馈页面问题</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>蜜芽久久香蕉</h3>
+        <p>以成熟香蕉风味为核心的食品品牌，专注成熟度分级与日常搭配研究。蜜芽久久香蕉相信，多等一点，味道会自己说话。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#story">品牌故事</a></li>
+          <li><a href="#flavor">风味系列</a></li>
+          <li><a href="#ritual">日常仪式</a></li>
+          <li><a href="#journal">灵感手记</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>支持</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#contact">合作与采购</a></li>
+          <li><a href="#contact">订阅手记</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系</h3>
+        <ul>
+          <li>邮箱：hello@miyajiujiu.example</li>
+          <li>工作时间：周一至周五 09:30–18:00</li>
+          <li>体验角：城市合作门店陆续开放</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 蜜芽久久香蕉 · 保留所有权利</span>
+      <span>本站内容为品牌展示，产品信息以当期供应为准</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到页面顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "蜜芽久久香蕉",
+  "description": "以成熟香蕉风味为核心的食品品牌，专注成熟度分级、风味研发与日常搭配。",
+  "slogan": "把久等的甜，做成日常的仪式",
+  "url": "https://www.miyajiujiu.example",
+  "foundingDate": "2014",
+  "email": "hello@miyajiujiu.example",
+  "knowsAbout": ["香蕉成熟度分级", "烘焙搭配", "早餐轻食", "香蕉风味研发"]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.classList.contains('nav-link') && window.innerWidth <= 860){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* 导航高亮 */
+  var links = Array.prototype.slice.call(document.querySelectorAll('.nav-link'));
+  var sections = links.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          links.forEach(function(a){ a.removeAttribute('aria-current'); });
+          var idx = sections.indexOf(en.target);
+          if(idx > -1) links[idx].setAttribute('aria-current','true');
+        }
+      });
+    },{rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ if(s) io.observe(s); });
+  }
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    var numEl = btn.querySelector('.like-num');
+    var n = Math.floor(Math.random()*40) + 6;
+    numEl.textContent = n;
+    btn.addEventListener('click', function(){
+      var liked = btn.getAttribute('aria-pressed') === 'true';
+      if(liked){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('active');
+        btn.firstChild.nodeValue = '♡ 喜欢 ';
+        numEl.textContent = String(n - 1);
+        n = n - 1;
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('active');
+        btn.firstChild.nodeValue = '♥ 已喜欢 ';
+        numEl.textContent = String(n + 1);
+        n = n + 1;
+        showToast('已收藏这款蜜芽久久香蕉风味');
+      }
+    });
+  });
+
+  /* 标签筛选 + 搜索 */
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('.tab'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#flavorCards .card'));
+  var searchInput = document.getElementById('flavorSearch');
+  var searchClear = document.getElementById('searchClear');
+  var hint = document.getElementById('filterHint');
+  var empty = document.getElementById('flavorEmpty');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var text = card.textContent.toLowerCase();
+      var okTag = activeFilter === 'all' || tags.indexOf(activeFilter) > -1;
+      var okSearch = !q || text.indexOf(q) > -1 || tags.toLowerCase().indexOf(q) > -1;
+      var show = okTag && okSearch;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    empty.style.display = shown === 0 ? 'block' : 'none';
+    var label = activeFilter === 'all' ? '全部风味' : '“' + activeFilter + '”';
+    hint.textContent = '当前筛选：' + label + (q ? ' · 搜索“' + searchInput.value.trim() + '”' : '') + '，共 ' + shown + ' 款蜜芽久久香蕉产品';
+  }
+  tabs.forEach(function(tab){
+    tab.addEventListener('click', function(){
+      tabs.forEach(function(t){ t.classList.remove('active'); t.setAttribute('aria-pressed','false'); });
+      tab.classList.add('active');
+      tab.setAttribute('aria-pressed','true');
+      activeFilter = tab.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchClear.addEventListener('click', function(){
+    searchInput.value = '';
+    activeFilter = 'all';
+    tabs.forEach(function(t){
+      var on = t.getAttribute('data-filter') === 'all';
+      t.classList.toggle('active', on);
+      t.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    applyFilter();
+    searchInput.focus();
+  });
+  applyFilter();
+
+  /* FAQ 手风琴 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      var panel = q.nextElementSibling;
+      document.querySelectorAll('.faq-q').forEach(function(other){
+        if(other !== q){
+          other.setAttribute('aria-expanded','false');
+          other.nextElementSibling.style.maxHeight = null;
+        }
+      });
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      panel.style.maxHeight = expanded ? null : panel.scrollHeight + 'px';
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，欢迎分享蜜芽久久香蕉');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('请手动复制地址栏链接分享蜜芽久久香蕉');
+    }
+  });
+
+  /* 分享 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var data = {title:'蜜芽久久香蕉', text:'把久等的甜，做成日常的仪式', url: window.location.href};
+    if(navigator.share){
+      navigator.share(data).catch(function(){});
+    }else{
+      showToast('可复制本页链接，分享蜜芽久久香蕉给朋友');
+    }
+  });
+
+  /* 订阅 / 反馈弹窗式提示 */
+  document.getElementById('subscribeBtn').addEventListener('click', function(){
+    showToast('已记录订阅意向，蜜芽久久香蕉手记将发到你的邮箱');
+  });
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    showToast('已收到反馈，我们会核对蜜芽久久香蕉页面内容');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
